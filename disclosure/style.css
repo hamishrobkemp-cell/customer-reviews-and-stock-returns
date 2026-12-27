@@ -1,0 +1,179 @@
+.tt .opening .headline {
+  font-size: 15px;
+  color: var(--sub);
+  margin-top: 10px;
+}
+.tt .headline strong {
+  color: var(--accent);
+}
+.tt .actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.tt .rank .stocktable {
+  margin: 18px 0;
+}
+.tt .stocktable > * {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 2fr repeat(4, 1fr);
+  gap: 12px;
+  align-items: center;
+  text-align: right;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14px;
+}
+.tt .stocktable > div {
+  font-size: 13px;
+  color: var(--dim);
+}
+.tt .stocktable button {
+  padding-block: 12px;
+}
+.tt .stocktable span:first-child {
+  text-align: left;
+}
+.tt .stocktable button span:first-child {
+  color: var(--accent);
+}
+.tt .stocktable button:hover {
+  background: var(--sheet);
+}
+.tt .compare .scoretable {
+  margin-top: 20px;
+}
+.tt .scoretable b,
+.tt .ledger b {
+  white-space: nowrap;
+}
+.tt .compare p + .arrow,
+.tt .case .arrow {
+  margin-top: 14px;
+}
+.tt .case {
+  justify-content: flex-start;
+}
+.tt .dots {
+  margin: 36px 0;
+}
+.tt .dots > div {
+  display: grid;
+  grid-template-columns: 155px 1fr 78px;
+  gap: 18px;
+  align-items: center;
+  min-height: 54px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.tt .dots .real {
+  border-top: 1px solid var(--rule);
+  margin-top: 10px;
+  color: var(--text);
+}
+.tt .dots > div > div {
+  height: 2px;
+  background: var(--rule);
+  position: relative;
+}
+.tt .dots b,
+.tt .dots i {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.tt .dots i {
+  height: 24px;
+  border-left: 1px solid #858fa1;
+}
+.tt .dots b {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.tt .dots strong {
+  text-align: right;
+  color: var(--accent);
+}
+.tt .dots .real b {
+  background: var(--text);
+}
+.tt .dots .real strong {
+  color: var(--text);
+}
+.tt .selection {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #16191ffa;
+  border: 1px solid #485262;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px #0005;
+  padding: 10px 16px;
+  bottom: 14px;
+  right: 4%;
+  max-width: 92%;
+  font-size: 13px;
+  z-index: 2;
+}
+.tt:has(.selection) footer {
+  padding-bottom: 106px;
+}
+@media (max-width: 1024px) {
+  .tt .dots > div {
+    grid-template-columns: 126px 1fr 72px;
+    gap: 12px;
+    font-size: 13px;
+  }
+  .tt .plot-head {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 670px) {
+  .tt .stocktable > * {
+    grid-template-columns: 1.4fr 0.95fr 1fr;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .tt .stocktable > div {
+    font-size: 12px;
+  }
+  .tt .stocktable span:nth-child(2),
+  .tt .stocktable span:nth-child(4) {
+    display: none;
+  }
+  .tt .opening .headline {
+    font-size: 14px;
+  }
+  .tt .opening .kicker {
+    row-gap: 3px;
+  }
+  .tt .dots > div {
+    grid-template-columns: 92px 1fr 64px;
+    font-size: 12px;
+  }
+  .tt .dots {
+    margin: 16px 0;
+  }
+  .tt .ledger > div,
+  .tt .scoretable > div {
+    font-size: 13px;
+  }
+  .tt .business .ledger > div {
+    font-size: 12px;
+  }
+  .tt .business h3 {
+    font-size: 18px;
+  }
+}
+.tt .case h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.tt .case p + h2 {
+  margin-top: 26px;
+}

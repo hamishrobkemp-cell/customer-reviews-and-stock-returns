@@ -1,0 +1,28 @@
+{
+  "n": 274447,
+  "training": 1641628,
+  "score": {
+    "agreement": 0.6803280779166834,
+    "lowRated": 42768,
+    "detected": 28247,
+    "flagged": 54420,
+    "recall": 0.6604704451926674,
+    "precision": 0.5190554943035649
+  },
+  "lex": {
+    "agreement": 0.6037486290613489,
+    "lowRated": 42768,
+    "detected": 12227,
+    "flagged": 22203,
+    "recall": 0.28589132061354283,
+    "precision": 0.5506913480160339
+  },
+  "majority": {
+    "agreement": 0.7247555994417866,
+    "lowRated": 42768,
+    "detected": 0,
+    "flagged": 0,
+    "recall": 0.0,
+    "precision": null
+  }
+}
